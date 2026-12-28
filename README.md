@@ -8,4 +8,4 @@ Static frontend (React/Vite build) extracted from nasa-tv.vercel.app and hosted 
 - Playback servers fallback: static list in assets/directStreams-422438ef.js
 - Owner admin email: ssif5635@gmail.com
 - Turnstile: disabled in this static build (sitekey emptied) because GitHub Pages cannot run a serverless verify endpoint; replacement endpoint code is in backend-worker.
-- Auth/chat/rooms: still the original Supabase project in v1 — replacement schema (with owner email already set) is in the local NASAFLIX-S44123/supabase package. See SETUP-GOOGLE.md there to finish your own Supabase + Google login.
+- Auth/chat/rooms: owner's own Supabase project `nyjjwbjhnzntiotsfsfn` (schema applied + verified 2026-12-28, Site URL + redirect allowlist set to https://s44123.github.io/**). Email login works now; Google provider pending the owner's Google OAuth client (see SETUP-GOOGLE.md in the local package: redirect URI https://nyjjwbjhnzntiotsfsfn.supabase.co/auth/v1/callback).
