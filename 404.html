@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- <link rel="icon" type="image/svg+xml" href="/vite.svg" /> -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="google-site-verification" content="pspn1ZNJ5bn67S5yPr5NPdMXuaNToVmIltZFYtwOLSs" />
+    <link rel="icon" type="image/png" href="/logo-circle.png" />
+    <link rel="apple-touch-icon" href="/logo-circle.png" />
+    <link rel="manifest" href="/manifest.json" />
+    <meta name="theme-color" content="#000000" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <title>NASAFLIX</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <meta name="description" content="NASAFLIX — Stream Movies, TV Series, and Anime seamlessly.">
+    <meta name="keywords" content="NASAFLIX, movies, series, anime, streaming">
+    <meta name="robots" content="index, follow">
+    <script>
+      /* Lightweight polyfills for older Android TV WebView / Chrome 61-84 */
+      (function () {
+        if (typeof globalThis === "undefined") {
+          window.globalThis = window;
+        }
+        if (!Object.fromEntries) {
+          Object.fromEntries = function (entries) {
+            var out = {};
+            if (!entries) return out;
+            var arr = Array.from(entries);
+            for (var i = 0; i < arr.length; i++) {
+              out[arr[i][0]] = arr[i][1];
+            }
+            return out;
+          };
+        }
+        if (!String.prototype.replaceAll) {
+          String.prototype.replaceAll = function (search, replacement) {
+            if (search instanceof RegExp) return this.replace(search, replacement);
+            return this.split(String(search)).join(String(replacement));
+          };
+        }
+        if (!Array.prototype.at) {
+          Array.prototype.at = function (n) {
+            n = Math.trunc(n) || 0;
+            if (n < 0) n += this.length;
+            return n < 0 || n >= this.length ? undefined : this[n];
+          };
+        }
+      })();
+    </script>
+
+
+    <link
+      rel="stylesheet"
+      type="text/css"
+      charset="UTF-8"
+      href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.6.0/slick.min.css"
+    />
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.6.0/slick-theme.min.css"
+    />
+    <script type="module" crossorigin src="/assets/index-c03fb85f.js"></script>
+    <link rel="stylesheet" href="/assets/index-5310f940.css">
+  </head>
+  <body>
+    <div id="root"></div>
+    
+  </body>
+</html>

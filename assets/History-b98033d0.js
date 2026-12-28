@@ -1,0 +1,1 @@
+import{a as o}from"./index-c03fb85f.js";import{U as r}from"./UserMovieSection-97886df0.js";import"./MoviePopUp-0ad73eed.js";import"./useUpdateLikedMovies-ea0cb3fe.js";import"./index-ac0071a4.js";import"./usePlayMovie-4fe9d2a6.js";function a(){return o(r,{from:"WatchedMovies"})}export{a as default};
